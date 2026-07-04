@@ -134,9 +134,19 @@ NFL Big Data Bowl 2023 competition data from Kaggle. Contains player tracking da
 
 6-page Power BI dashboard connected to Snowflake:
 
+
 1. **Executive Overview** — KPI cards, pass result distribution, trends
+   <img width="2075" height="1169" alt="Screenshot 2026-07-04 125423" src="https://github.com/user-attachments/assets/f9e3c300-efab-45f6-a939-9854c9655d33" />
+
 2. **Route & Formation** — Route effectiveness, formation heatmap
+   <img width="2075" height="1168" alt="Screenshot 2026-07-04 125435" src="https://github.com/user-attachments/assets/15582694-3931-4759-836b-d39997ba9c62" />
+
 3. **Defensive Coverage** — Man vs zone, coverage type analysis
-4. **Separation & Reaction** — Metric deep dives, scatter plots
-5. **Situational Analysis** — Down & distance, field position, quarter
-6. **Team Comparison** — Offensive and defensive team rankings
+  <img width="2073" height="1167" alt="Screenshot 2026-07-04 125443" src="https://github.com/user-attachments/assets/1c928146-fb8f-45c6-9e74-428ec86265a4" />
+   
+4. **Situational Analysis** — Down & distance, field position, quarter
+    <img width="2079" height="1167" alt="Screenshot 2026-07-04 125451" src="https://github.com/user-attachments/assets/3af939f5-1ccf-4311-8e5a-81be47c41007" />
+
+5. **Team Comparison** — Offensive and defensive team rankings
+    <img width="2077" height="1164" alt="Screenshot 2026-07-04 125502" src="https://github.com/user-attachments/assets/b5401e05-3c98-4a55-b52a-edf8b9076bf4" />
+
